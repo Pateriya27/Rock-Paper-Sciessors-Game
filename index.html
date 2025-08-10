@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Rock_Paper_Sciessors</title>
+</head>
+
+<body>
+    <h1>Rock Paper Sciessors</h1>
+    <div id="scoreCard">
+        <p id="win" style="color: green;">Win : 0</p>
+        <p id="lose" style="color: red;">Lose : 0</p>
+        <p id="tie" style="color: black;">Tie : 0</p>
+    </div>
+    <div class="main">
+
+        <button onclick="playGame('rock')">
+            <img src="rock.png" alt="rock">
+        </button>
+
+        <button id="paper" onclick="playGame('paper')">
+            <img src="paper.png" alt="paper">
+        </button>
+
+        <button id="sciessors" onclick="playGame('sciessors')">
+            <img src="sciessors.png" alt="sciessors">
+        </button>
+    </div>
+
+    <div id="resultCard">
+
+    </div>
+
+    <div id="resetBtn">
+        <button onclick="reset()">Reset Score</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
